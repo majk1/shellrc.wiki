@@ -1,3 +1,1 @@
-* [First install]()
-* [Update]()
-* [Workarounds]()
+
