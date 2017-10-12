@@ -1,5 +1,3 @@
-# Update
-
 ## in a shell where shellrc included
 ```
 $ shellrc-update
