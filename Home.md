@@ -1,3 +1,0 @@
-First install
-Update
-Workarounds
