@@ -1,1 +1,3 @@
-Welcome to the shellrc wiki!
+* [First install]()
+* [Update]()
+* [Workarounds]()
