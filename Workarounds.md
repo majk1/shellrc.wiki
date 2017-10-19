@@ -2,7 +2,7 @@
 
 If you have an older jdk (for example jdk1.8.0_144), you can switch back to that until the java apps are ready for java 9.
 
-To _partially_ disable java 9 in macOS (_**keep jdk-9 but make the jdk1.8.0_144 the default**_) rename the **Info.plist** under the jdk-9 directory:
+To _partially_ disable java 9 in macOS (**keep jdk-9\* but make the jdk1.8.0_\* the default**) rename the **Info.plist** under the jdk-9\* directory:
 
 `/Library/Java/JavaVirtualMachines/jdk-9.jdk/Contents/Info.plist`
 to
